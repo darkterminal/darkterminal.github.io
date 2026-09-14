@@ -4,875 +4,595 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>IMAM ALI MUSTOFA – SENIOR SOFTWARE ENGINEER</title>
-
-    <!-- Import Inter as D-DIN substitute -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>IMAM ALI MUSTOFA – SENIOR SOFTWARE ENGINEER :: HOMEPAGE</title>
+    <meta name="description" content="Welcome to the homepage of Imam Ali Mustofa, Senior Software Engineer specializing in Laravel and full-stack web development." />
 
     <style>
-        /* SPASEX DESIGN SYSTEM TOKENS */
-        :root {
-          /* Colors */
-          --canvas-night: #000000;
-          --canvas-night-soft: #0a0a0a;
-          --on-primary: #ffffff;
-          --on-primary-mute: #f0f0fa;
-          --hairline-on-dark: #3a3a3f;
-          
-          /* Typography - Using Inter as D-DIN substitute */
-          --font-display: 'Inter', 'Arial Narrow', Arial, sans-serif;
-          --font-body: 'Inter', Arial, sans-serif;
-          
-          /* Display sizes with uppercase, tight leading, positive tracking */
-          --display-xxl: 80px;
-          --display-xl: 60px;
-          --display-lg: 48px;
-          --body-md: 16px;
-          --body-lg: 16px;
-          --button-cap: 13.008px;
-          --micro-cap: 12px;
-          --caption: 13.008px;
-          
-          /* Spacing */
-          --spacing-xs: 8px;
-          --spacing-sm: 12px;
-          --spacing-md: 16px;
-          --spacing-lg: 18px;
-          --spacing-xl: 24px;
-          --spacing-xxl: 32px;
-          --spacing-huge: 48px;
-          
-          /* Shapes */
-          --rounded-pill: 32px;
-          --rounded-sm: 8px;
-        }
-    
+        /* =====================================================
+           GLOBAL
+           ===================================================== */
         * {
-          box-sizing: border-box;
+            box-sizing: border-box;
         }
-    
+
         html {
-          scroll-behavior: smooth;
+            background: #008080; /* classic teal desktop background */
         }
-    
+
         body {
-          margin: 0;
-          font-family: var(--font-body);
-          background: var(--canvas-night);
-          color: var(--on-primary);
-          line-height: 1.5;
-          font-size: var(--body-md);
-          letter-spacing: 0.32px;
-        }
-    
-        /* FIXED OVERLAY NAVIGATION */
-        .nav-bar-overlay {
-          position: fixed;
-          top: 0;
-          left: 0;
-          right: 0;
-          z-index: 1000;
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          padding: var(--spacing-xl) var(--spacing-xxl);
-          background: transparent;
-        }
-    
-        .nav-logo {
-          font-family: var(--font-display);
-          font-size: var(--micro-cap);
-          font-weight: 700;
-          text-transform: uppercase;
-          letter-spacing: 1.17px;
-          color: var(--on-primary);
-          text-decoration: none;
-        }
-    
-        .nav-items {
-          display: flex;
-          gap: var(--spacing-xl);
-        }
-    
-        .nav-items a {
-          font-family: var(--font-display);
-          font-size: var(--button-cap);
-          font-weight: 700;
-          text-transform: uppercase;
-          letter-spacing: 1.17px;
-          color: var(--on-primary);
-          text-decoration: none;
-          transition: opacity 0.2s ease;
-        }
-    
-        .nav-items a:hover {
-          opacity: 0.7;
-        }
-    
-        /* FULL-BLEED PHOTO HERO BAND */
-        .hero-band {
-          position: relative;
-          min-height: 100vh;
-          width: 100%;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          overflow: hidden;
-          background: var(--canvas-night);
-        }
-    
-        .hero-bg {
-          position: absolute;
-          inset: 0;
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-          opacity: 0.6;
-        }
-    
-        .hero-content {
-          position: relative;
-          z-index: 1;
-          max-width: 1200px;
-          padding: 0 var(--spacing-xl);
-          text-align: left;
-        }
-    
-        /* DISPLAY TYPOGRAPHY - UPPERCASE, TIGHT LEADING, POSITIVE TRACKING */
-        .display-xxl {
-          font-family: var(--font-display);
-          font-size: var(--display-xxl);
-          font-weight: 700;
-          text-transform: uppercase;
-          line-height: 0.95;
-          letter-spacing: 1.6px;
-          margin: 0 0 var(--spacing-xl);
-          color: var(--on-primary);
-        }
-    
-        .display-xl {
-          font-family: var(--font-display);
-          font-size: var(--display-xl);
-          font-weight: 700;
-          text-transform: uppercase;
-          line-height: 1.2;
-          letter-spacing: 1.2px;
-          margin: 0 0 var(--spacing-lg);
-          color: var(--on-primary);
-        }
-    
-        .display-lg {
-          font-family: var(--font-display);
-          font-size: var(--display-lg);
-          font-weight: 700;
-          text-transform: uppercase;
-          line-height: 1.25;
-          letter-spacing: 0.96px;
-          margin: 0 0 var(--spacing-md);
-          color: var(--on-primary);
-        }
-    
-        /* MICRO CAP - EYEBROW TEXT */
-        .micro-cap {
-          font-family: var(--font-display);
-          font-size: var(--micro-cap);
-          font-weight: 400;
-          text-transform: uppercase;
-          line-height: 2.0;
-          letter-spacing: 0.96px;
-          color: var(--on-primary-mute);
-        }
-    
-        /* BUTTON GHOST ON DARK - PILL CTA */
-        .button-ghost-on-dark {
-          display: inline-block;
-          font-family: var(--font-display);
-          font-size: var(--button-cap);
-          font-weight: 700;
-          text-transform: uppercase;
-          letter-spacing: 1.17px;
-          color: var(--on-primary);
-          background: transparent;
-          border: 1px solid var(--on-primary);
-          border-radius: var(--rounded-pill);
-          padding: var(--spacing-lg) var(--spacing-xl);
-          text-decoration: none;
-          cursor: pointer;
-          transition: all 0.2s ease;
-          min-height: 50px;
-        }
-    
-        .button-ghost-on-dark:hover {
-          background: var(--on-primary);
-          color: var(--canvas-night);
-        }
-    
-        /* CONTENT SECTIONS */
-        .content-section {
-          background: var(--canvas-night-soft);
-          padding: var(--spacing-huge) var(--spacing-xl);
-          border-top: 1px solid var(--hairline-on-dark);
-        }
-    
-        .content-container {
-          max-width: 1200px;
-          margin: 0 auto;
-        }
-    
-        /* BODY TYPOGRAPHY */
-        .body-lg {
-          font-size: var(--body-lg);
-          line-height: 1.7;
-          letter-spacing: 0.32px;
-          color: var(--on-primary);
-          margin: 0 0 var(--spacing-md);
-        }
-    
-        .body-md {
-          font-size: var(--body-md);
-          line-height: 1.5;
-          letter-spacing: 0.32px;
-          color: var(--on-primary);
-          margin: 0 0 var(--spacing-sm);
-        }
-    
-        /* SKILLS GRID */
-        .skills-grid {
-          display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-          gap: var(--spacing-xxl);
-          margin-top: var(--spacing-huge);
-        }
-    
-        .skill-category .skill-title {
-          font-family: var(--font-display);
-          font-size: var(--micro-cap);
-          font-weight: 700;
-          text-transform: uppercase;
-          letter-spacing: 1.17px;
-          color: var(--on-primary-mute);
-          margin-bottom: var(--spacing-md);
-        }
-    
-        .skill-list {
-          list-style: none;
-          padding: 0;
-          margin: 0;
-        }
-    
-        .skill-list li {
-          font-size: var(--body-md);
-          line-height: 1.7;
-          letter-spacing: 0.32px;
-          color: var(--on-primary);
-          margin-bottom: var(--spacing-xs);
-        }
-    
-        /* EXPERIENCE ITEMS */
-        .experience-item {
-          margin-bottom: var(--spacing-huge);
-        }
-    
-        .experience-title {
-          font-family: var(--font-display);
-          font-size: var(--display-lg);
-          font-weight: 700;
-          text-transform: uppercase;
-          line-height: 1.25;
-          letter-spacing: 0.96px;
-          color: var(--on-primary);
-          margin: 0 0 var(--spacing-sm);
-        }
-    
-        .experience-meta {
-          font-family: var(--font-display);
-          font-size: var(--micro-cap);
-          font-weight: 400;
-          text-transform: uppercase;
-          line-height: 2.0;
-          letter-spacing: 0.96px;
-          color: var(--on-primary-mute);
-          margin: 0 0 var(--spacing-md);
-        }
-    
-        .experience-list {
-          list-style: none;
-          padding: 0;
-          margin: 0;
-        }
-    
-        .experience-list li {
-          font-size: var(--body-md);
-          line-height: 1.7;
-          letter-spacing: 0.32px;
-          color: var(--on-primary);
-          margin-bottom: var(--spacing-sm);
-          padding-left: var(--spacing-md);
-          position: relative;
-        }
-    
-        .experience-list li::before {
-          content: '\f061';
-          font-family: 'Font Awesome 6 Free';
-          font-weight: 900;
-          position: absolute;
-          left: 0;
-          color: var(--on-primary-mute);
-        }
-    
-        /* PROJECTS LIST */
-        .projects-list {
-          list-style: none;
-          padding: 0;
-          margin: 0;
-        }
-    
-        .projects-list li {
-          font-size: var(--body-md);
-          line-height: 1.7;
-          letter-spacing: 0.32px;
-          color: var(--on-primary);
-          margin-bottom: var(--spacing-md);
-          padding-left: var(--spacing-md);
-          position: relative;
-        }
-    
-        .projects-list li::before {
-          content: '\f067';
-          font-family: 'Font Awesome 6 Free';
-          font-weight: 900;
-          position: absolute;
-          left: 0;
-          color: var(--on-primary-mute);
-        }
-    
-        /* OPEN SOURCE */
-        .opensource-list {
-          list-style: none;
-          padding: 0;
-          margin: 0;
-        }
-    
-        .opensource-list li {
-          margin-bottom: var(--spacing-md);
-        }
-    
-        .opensource-link {
-          font-family: var(--font-display);
-          font-size: var(--body-md);
-          font-weight: 700;
-          text-transform: uppercase;
-          letter-spacing: 0.96px;
-          color: var(--on-primary);
-          text-decoration: underline;
-        }
-    
-        .opensource-link:hover {
-          color: var(--on-primary-mute);
-        }
-    
-        .opensource-desc {
-          font-size: var(--body-md);
-          line-height: 1.5;
-          letter-spacing: 0.32px;
-          color: var(--on-primary-mute);
-          margin: var(--spacing-xs) 0 0;
-        }
-    
-        /* FOOTER */
-        .footer-dark {
-          background: var(--canvas-night);
-          padding: var(--spacing-xxl) var(--spacing-xl);
-          border-top: 1px solid var(--hairline-on-dark);
-        }
-    
-        .footer-content {
-          max-width: 1200px;
-          margin: 0 auto;
-        }
-    
-        .footer-text {
-          font-size: var(--caption);
-          line-height: 1.5;
-          color: var(--on-primary-mute);
-          margin: 0;
-        }
-    
-        /* LINKS */
-        a.link-on-dark {
-          color: var(--on-primary);
-          text-decoration: underline;
-        }
-    
-        a.link-on-dark:hover {
-          color: var(--on-primary-mute);
-        }
-    
-        /* RESPONSIVE */
-        @media (max-width: 1279px) {
-          .display-xxl {
-            font-size: var(--display-xl);
-          }
-        }
-    
-        @media (max-width: 960px) {
-          .display-xxl {
-            font-size: var(--display-lg);
-          }
-          
-          .nav-items {
-            display: none;
-          }
-        }
-    
-        @media (max-width: 767px) {
-          .display-xxl {
-            font-size: 48px;
-          }
-          
-          .display-lg {
-            font-size: 36px;
-          }
-          
-          .nav-bar-overlay {
-            padding: var(--spacing-lg) var(--spacing-xl);
-          }
-        }
-    
-        @media (max-width: 599px) {
-          .display-xxl {
-            font-size: 40px;
-          }
-          
-          .display-lg {
-            font-size: 28px;
-          }
-          
-          .content-section {
-            padding: var(--spacing-huge) var(--spacing-md);
-          }
-        }
-    
-        /* PRINT STYLES */
-        @media print {
-          :root {
-            --canvas-night: #ffffff;
-            --canvas-night-soft: #ffffff;
-            --on-primary: #000000;
-            --on-primary-mute: #333333;
-            --hairline-on-dark: #cccccc;
-          }
-        
-          body {
-            background: #ffffff;
+            margin: 0;
+            padding: 20px 10px 40px;
+            background: #008080;
+            background-image:
+                repeating-linear-gradient(0deg, rgba(0,0,0,0.04) 0px, rgba(0,0,0,0.04) 1px, transparent 1px, transparent 3px),
+                repeating-linear-gradient(90deg, rgba(0,0,0,0.04) 0px, rgba(0,0,0,0.04) 1px, transparent 1px, transparent 3px);
+            font-family: "Times New Roman", Times, serif;
+            font-size: 16px;
             color: #000000;
-          }
-        
-          .nav-bar-overlay,
-          .hero-bg,
-          .button-ghost-on-dark {
-            display: none;
-          }
-        
-          .hero-band {
-            min-height: auto;
-            padding: var(--spacing-huge) 0;
-          }
-        
-          .display-xxl {
-            font-size: 24px;
-            letter-spacing: 0;
-          }
-        
-          .display-lg {
-            font-size: 18px;
-          }
-        
-          .content-section {
-            padding: var(--spacing-xl) 0;
+            line-height: 1.5;
+        }
+
+        a {
+            color: #0000EE;
+        }
+
+        a:visited {
+            color: #551A8B;
+        }
+
+        a:active {
+            color: #FF0000;
+        }
+
+        hr {
             border: none;
-          }
-        
-          @page {
-            margin: 20mm;
-          }
+            border-top: 2px solid #808080;
+            border-bottom: 1px solid #ffffff;
+            margin: 14px 0;
         }
 
-        /* BRUTALIST OVERRIDE */
-        :root {
-          --canvas-night: #f3f0e8;
-          --canvas-night-soft: #f3f0e8;
-          --on-primary: #111111;
-          --on-primary-mute: #111111;
-          --hairline-on-dark: #111111;
-          --accent: #ff3b20;
-          --acid: #d8ff00;
-          --font-display: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-          --font-body: Arial, Helvetica, sans-serif;
-          --spacing-xl: 28px;
-          --spacing-xxl: 40px;
-          --spacing-huge: 88px;
+        h1, h2, h3 {
+            font-family: "Times New Roman", Times, serif;
         }
 
-        body {
-          background: var(--canvas-night);
-          color: var(--on-primary);
-          font-family: var(--font-body);
-          letter-spacing: 0;
+        /* =====================================================
+           RETRO THEME / MAIN CONTAINER
+           ===================================================== */
+        .page-wrap {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #C0C0C0;
+            border: 3px solid #000000;
+            box-shadow: 6px 6px 0 rgba(0,0,0,0.5);
         }
 
-        .nav-bar-overlay {
-          position: absolute;
-          padding: 18px 24px;
-          border-bottom: 3px solid var(--on-primary);
-          background: var(--acid);
+        .titlebar {
+            background: #000080;
+            background-image: linear-gradient(90deg, #000080, #1084d0 90%, #000080);
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 13px;
+            padding: 4px 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
 
-        .nav-logo,
-        .nav-items a {
-          color: var(--on-primary);
-          letter-spacing: 0;
+        .titlebar .dots span {
+            display: inline-block;
+            width: 14px;
+            height: 14px;
+            background: #C0C0C0;
+            border: 1px solid #000000;
+            text-align: center;
+            line-height: 12px;
+            margin-left: 3px;
+            color: #000000;
+            font-size: 11px;
         }
 
-        .nav-logo:hover,
-        .nav-items a:hover {
-          color: var(--on-primary);
+        .inner {
+            padding: 14px 18px 20px;
+            background: #D4D0C8;
         }
 
-        .nav-logo {
-          font-size: 16px;
+        /* Bevel panel helper (outset) */
+        .panel-out {
+            background: #C0C0C0;
+            border-top: 2px solid #ffffff;
+            border-left: 2px solid #ffffff;
+            border-right: 2px solid #000000;
+            border-bottom: 2px solid #000000;
+            padding: 12px;
         }
 
-        .nav-items {
-          gap: 0;
+        /* Bevel panel helper (inset) */
+        .panel-in {
+            background: #ffffff;
+            border-top: 2px solid #000000;
+            border-left: 2px solid #000000;
+            border-right: 2px solid #ffffff;
+            border-bottom: 2px solid #ffffff;
+            padding: 12px;
         }
 
-        .nav-items a {
-          padding: 5px 10px;
-          border-left: 2px solid var(--on-primary);
+        /* =====================================================
+           HEADER
+           ===================================================== */
+        .header-banner {
+            text-align: center;
+            background: #000080;
+            color: #FFFF00;
+            padding: 14px 10px;
+            border: 2px outset #C0C0C0;
+            margin-bottom: 14px;
         }
 
-        .nav-items a:hover {
-          opacity: 1;
-          background: var(--accent);
+        .header-banner .ascii-stars {
+            font-family: "Courier New", Courier, monospace;
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: #00FFFF;
         }
 
-        .hero-band {
-          min-height: 78vh;
-          align-items: flex-end;
-          justify-content: flex-start;
-          padding: 140px 6vw 9vw;
-          background: var(--accent);
-          border-bottom: 3px solid var(--on-primary);
+        .header-banner h1 {
+            margin: 8px 0 2px;
+            font-size: 30px;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 0 #000000;
         }
 
-        .hero-band::before {
-          content: '01 / INTRODUCTION';
-          position: absolute;
-          top: 110px;
-          right: 6vw;
-          padding: 8px 12px;
-          border: 3px solid var(--on-primary);
-          background: var(--canvas-night);
-          font: 700 12px/1 var(--font-body);
-          letter-spacing: 1px;
+        .header-banner .job-title {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            font-weight: bold;
+            color: #00FF00;
+            margin: 0 0 8px;
         }
 
-        .hero-bg {
-          inset: auto 6vw 9vw auto;
-          width: 28vw;
-          height: 28vw;
-          max-width: 360px;
-          max-height: 360px;
-          background: var(--acid);
-          border: 3px solid var(--on-primary);
-          opacity: 1;
+        .welcome-line {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
+            color: #ffffff;
         }
 
-        .hero-bg::after {
-          content: 'NO\A FILTER\A / JUST\A CODE';
-          white-space: pre;
-          position: absolute;
-          inset: 15px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          border: 3px solid var(--on-primary);
-          font: 42px/0.9 var(--font-display);
-          text-align: center;
+        .blink {
+            animation: blinker 1.1s step-start infinite;
         }
 
-        .hero-content {
-          z-index: 1;
-          max-width: 850px;
-          padding: 0;
+        @keyframes blinker {
+            50% { opacity: 0; }
         }
 
-        .micro-cap,
-        .skill-title,
-        .experience-meta {
-          color: var(--on-primary);
-          font-family: var(--font-body);
-          font-weight: 700;
-          letter-spacing: 1px;
+        @media (prefers-reduced-motion: reduce) {
+            .blink,
+            .marquee-track {
+                animation: none !important;
+            }
         }
 
-        .display-xxl,
-        .display-xl,
-        .display-lg,
-        .experience-title {
-          color: var(--on-primary);
-          font-family: var(--font-display);
-          font-weight: 900;
-          letter-spacing: 0;
+        .status-indicator {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 11px;
+            color: #00FF00;
         }
 
-        .display-xxl {
-          max-width: 800px;
-          margin-bottom: 24px;
-          font-size: clamp(58px, 10vw, 144px);
-          line-height: 0.82;
+        .status-indicator .dot {
+            color: #00FF00;
         }
 
-        .display-xl {
-          display: inline-block;
-          margin-bottom: 48px;
-          padding: 8px 14px 4px;
-          background: var(--on-primary);
-          color: var(--canvas-night);
-          font-size: clamp(42px, 7vw, 88px);
-          line-height: 0.95;
+        /* =====================================================
+           NAVIGATION
+           ===================================================== */
+        nav.retro-nav {
+            margin-bottom: 14px;
         }
 
-        .display-lg {
-          font-size: clamp(30px, 5vw, 64px);
-          line-height: 0.92;
+        nav.retro-nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 8px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            justify-content: center;
+            background: #C0C0C0;
+            border-top: 2px solid #ffffff;
+            border-left: 2px solid #ffffff;
+            border-right: 2px solid #000000;
+            border-bottom: 2px solid #000000;
         }
 
-        .body-lg,
-        .body-md,
-        .skill-list li,
-        .experience-list li,
-        .projects-list li,
-        .opensource-desc {
-          color: var(--on-primary);
+        nav.retro-nav a {
+            display: block;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font-weight: bold;
+            text-decoration: none;
+            color: #000000;
+            background: #C0C0C0;
+            padding: 6px 10px;
+            border-top: 2px solid #ffffff;
+            border-left: 2px solid #ffffff;
+            border-right: 2px solid #000000;
+            border-bottom: 2px solid #000000;
         }
 
-        .body-lg {
-          max-width: 600px;
-          font-weight: 700;
-          line-height: 1.25;
+        nav.retro-nav a:visited {
+            color: #000000;
         }
 
-        .button-ghost-on-dark {
-          border: 3px solid var(--on-primary);
-          border-radius: 0;
-          background: var(--on-primary);
-          color: var(--canvas-night);
-          box-shadow: 7px 7px 0 var(--on-primary);
-          font-family: var(--font-body);
-          letter-spacing: 0;
+        nav.retro-nav a:hover,
+        nav.retro-nav a:focus-visible {
+            background: #dedede;
         }
 
-        .button-ghost-on-dark:hover {
-          transform: translate(7px, 7px);
-          box-shadow: none;
-          background: var(--acid);
-          color: var(--on-primary);
+        nav.retro-nav a:active {
+            border-top: 2px solid #000000;
+            border-left: 2px solid #000000;
+            border-right: 2px solid #ffffff;
+            border-bottom: 2px solid #ffffff;
+            color: #FF0000;
         }
 
-        .content-section {
-          padding: var(--spacing-huge) 6vw;
-          border-top: 3px solid var(--on-primary);
-          background: var(--canvas-night);
+        a:focus-visible,
+        nav.retro-nav a:focus-visible {
+            outline: 2px dashed #000000;
+            outline-offset: 2px;
         }
 
-        .content-section:nth-of-type(odd) {
-          background: var(--acid);
+        /* Marquee-style moving strip */
+        .marquee-wrap {
+            overflow: hidden;
+            background: #000000;
+            color: #FFFF00;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 12px;
+            padding: 4px 0;
+            border: 2px inset #C0C0C0;
+            margin-bottom: 14px;
+            white-space: nowrap;
         }
 
-        .content-container,
-        .footer-content {
-          max-width: 1240px;
+        .marquee-track {
+            display: inline-block;
+            padding-left: 100%;
+            animation: scroll-left 18s linear infinite;
         }
 
-        .content-section:first-of-type .body-lg {
-          max-width: 920px;
-          font-size: clamp(24px, 3vw, 42px);
-          line-height: 1.1;
+        @keyframes scroll-left {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
         }
 
-        .skills-grid {
-          gap: 3px;
-          margin-top: 0;
-          border: 3px solid var(--on-primary);
-          background: var(--on-primary);
+        /* =====================================================
+           CONTENT SECTIONS
+           ===================================================== */
+        .section {
+            margin-bottom: 16px;
         }
 
-        .skill-category {
-          min-height: 220px;
-          padding: 20px;
-          background: var(--canvas-night);
+        .section-header {
+            background: #000080;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 13px;
+            letter-spacing: 1px;
+            padding: 5px 10px;
+            border: 2px outset #1084d0;
         }
 
-        .skill-category:nth-child(even) {
-          background: var(--accent);
+        .section-header h2 {
+            margin: 0;
+            font-size: 13px;
+            font-family: Arial, Helvetica, sans-serif;
         }
 
-        .skill-category .skill-title {
-          margin-bottom: 30px;
-          padding-bottom: 8px;
-          border-bottom: 3px solid var(--on-primary);
-        }
-
-        .skill-list li {
-          margin-bottom: 4px;
-          font-weight: 700;
-        }
-
-        .experience-item {
-          margin-bottom: 0;
-          padding: 34px 0 48px;
-          border-bottom: 3px solid var(--on-primary);
-        }
-
-        .experience-item:last-child {
-          border-bottom: 0;
-        }
-
-        .experience-title {
-          max-width: 900px;
-          margin-bottom: 12px;
-        }
-
-        .experience-meta {
-          display: inline-block;
-          padding: 4px 8px;
-          background: var(--on-primary);
-          color: var(--canvas-night);
-          line-height: 1.2;
-        }
-
-        .experience-list li::before {
-          content: '\f061';
-          font-family: 'Font Awesome 6 Free';
-          font-weight: 900;
-          color: var(--accent);
-        }
-
-        .projects-list li,
-        .opensource-list li {
-          margin-bottom: 18px;
-          padding: 18px;
-          border: 3px solid var(--on-primary);
-          background: var(--canvas-night);
-        }
-
-        .projects-list li::before {
-          content: '\f067';
-          font-family: 'Font Awesome 6 Free';
-          font-weight: 900;
-          color: var(--accent);
-        }
-
-        .opensource-list li:nth-child(even) {
-          background: var(--accent);
-        }
-
-        .opensource-link {
-          color: var(--on-primary);
-          text-decoration-thickness: 3px;
-          text-underline-offset: 3px;
-        }
-
-        .opensource-link:hover {
-          color: var(--accent);
-        }
-
-        .footer-dark .link-on-dark {
-          color: var(--acid);
-          text-decoration-thickness: 3px;
-          text-underline-offset: 3px;
-        }
-
-        .footer-dark .link-on-dark:hover {
-          color: var(--accent);
-        }
-
-        a:focus-visible {
-          outline: 3px solid var(--accent);
-          outline-offset: 4px;
-        }
-
-        .footer-dark a:focus-visible {
-          outline-color: var(--acid);
-        }
-
-        .footer-dark {
-          padding: 40px 6vw;
-          border-top: 3px solid var(--on-primary);
-          background: var(--on-primary);
-          color: var(--canvas-night);
-        }
-
-        .footer-text {
-          color: var(--canvas-night);
-          font-weight: 700;
-        }
-
-        @media (max-width: 960px) {
-          .nav-items {
-            display: none;
-          }
-
-          .hero-bg {
-            width: 180px;
-            height: 180px;
-          }
-
-          .hero-bg::after {
-            font-size: 25px;
-          }
-        }
-
-        @media (max-width: 599px) {
-          .nav-bar-overlay {
+        .section-body {
+            background: #ffffff;
+            border-top: 2px solid #000000;
+            border-left: 2px solid #000000;
+            border-right: 2px solid #ffffff;
+            border-bottom: 2px solid #ffffff;
             padding: 14px 16px;
-          }
+        }
 
-          .hero-band {
-            min-height: 88vh;
-            padding: 130px 16px 48px;
-          }
+        .divider-ascii {
+            font-family: "Courier New", Courier, monospace;
+            font-size: 12px;
+            color: #808080;
+            text-align: center;
+            margin: 10px 0;
+            letter-spacing: 1px;
+        }
 
-          .hero-band::before {
-            top: 92px;
-            right: 16px;
-          }
+        /* =====================================================
+           SKILLS
+           ===================================================== */
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
 
-          .hero-bg {
-            inset: auto 16px 32px auto;
-            width: 120px;
-            height: 120px;
-          }
+        .skills-table td {
+            vertical-align: top;
+            width: 50%;
+            padding: 6px;
+        }
 
-          .hero-bg::after {
-            inset: 8px;
-            font-size: 17px;
-          }
+        .skill-box {
+            border-top: 2px solid #000000;
+            border-left: 2px solid #000000;
+            border-right: 2px solid #ffffff;
+            border-bottom: 2px solid #ffffff;
+            background: #D4D0C8;
+        }
 
-          .content-section {
-            padding: 56px 16px;
-          }
+        .skill-box-title {
+            background: #008080;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 8px;
+            text-align: center;
+        }
 
-          .display-xl {
-            margin-bottom: 30px;
-          }
+        .skill-box ul {
+            margin: 0;
+            padding: 8px 8px 8px 24px;
+            font-size: 14px;
+        }
+
+        .skill-box li {
+            margin-bottom: 4px;
+        }
+
+        /* =====================================================
+           EXPERIENCE
+           ===================================================== */
+        .exp-item {
+            margin-bottom: 18px;
+        }
+
+        .exp-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 0 0 2px;
+        }
+
+        .exp-meta {
+            font-family: "Courier New", Courier, monospace;
+            font-size: 12px;
+            color: #000080;
+            font-weight: bold;
+            margin: 0 0 6px;
+        }
+
+        .exp-item ul {
+            margin: 6px 0 0;
+            padding-left: 20px;
+        }
+
+        .exp-item li {
+            margin-bottom: 4px;
+        }
+
+        .exp-sep {
+            font-family: "Courier New", Courier, monospace;
+            color: #808080;
+            font-size: 11px;
+            letter-spacing: 0;
+            margin: 10px 0;
+            white-space: pre-wrap;
+            word-break: break-all;
+        }
+
+        /* =====================================================
+           PROJECTS
+           ===================================================== */
+        .project-entry {
+            margin-bottom: 12px;
+            padding: 10px;
+            background: #D4D0C8;
+            border-top: 2px solid #ffffff;
+            border-left: 2px solid #ffffff;
+            border-right: 2px solid #000000;
+            border-bottom: 2px solid #000000;
+        }
+
+        .project-entry .tag {
+            font-family: "Courier New", Courier, monospace;
+            font-size: 12px;
+            font-weight: bold;
+            color: #FF0000;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        /* =====================================================
+           OPEN SOURCE
+           ===================================================== */
+        .os-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .os-list li {
+            padding: 8px 0;
+            border-bottom: 1px dashed #808080;
+        }
+
+        .os-list li:last-child {
+            border-bottom: none;
+        }
+
+        .os-list .plus {
+            color: #008000;
+            font-weight: bold;
+            font-family: "Courier New", Courier, monospace;
+        }
+
+        .os-link {
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .os-desc {
+            margin: 4px 0 0 18px;
+            font-size: 14px;
+        }
+
+        .visit-badge {
+            display: inline-block;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            font-weight: bold;
+            color: #000000;
+            background: #FFFF00;
+            border: 1px solid #000000;
+            padding: 1px 5px;
+            margin-left: 6px;
+            text-decoration: none;
+            vertical-align: middle;
+        }
+
+        .new-badge {
+            display: inline-block;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            font-weight: bold;
+            color: #ffffff;
+            background: #FF0000;
+            padding: 1px 5px;
+            margin-left: 6px;
+            transform: rotate(-3deg);
+        }
+
+        /* =====================================================
+           FOOTER / WEBMASTER AREA
+           ===================================================== */
+        footer.webmaster-area {
+            margin-top: 20px;
+            background: #000000;
+            color: #C0C0C0;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 12px;
+            padding: 14px 16px;
+            border: 2px inset #808080;
+            text-align: center;
+        }
+
+        footer.webmaster-area a {
+            color: #00FFFF;
+        }
+
+        footer.webmaster-area a:visited {
+            color: #FF00FF;
+        }
+
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin: 10px 0;
+        }
+
+        .best-viewed-badge {
+            background: #C0C0C0;
+            color: #000000;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 10px;
+            font-weight: bold;
+            padding: 4px 8px;
+            border-top: 2px solid #ffffff;
+            border-left: 2px solid #ffffff;
+            border-right: 2px solid #000000;
+            border-bottom: 2px solid #000000;
+        }
+
+        .visitor-counter {
+            font-family: "Courier New", Courier, monospace;
+            font-size: 20px;
+            font-weight: bold;
+            background: #000000;
+            color: #00FF00;
+            letter-spacing: 4px;
+            padding: 4px 10px;
+            border: 2px solid #00FF00;
+            display: inline-block;
+            margin-top: 6px;
+        }
+
+        .under-construction {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 11px;
+            font-weight: bold;
+            color: #000000;
+            background: #FFFF00;
+            border: 2px dashed #000000;
+            padding: 6px 10px;
+            display: inline-block;
+            margin: 10px 0;
+        }
+
+        /* =====================================================
+           RESPONSIVE
+           ===================================================== */
+        @media (max-width: 640px) {
+            body {
+                padding: 8px 4px 24px;
+            }
+
+            .inner {
+                padding: 10px 10px 16px;
+            }
+
+            .header-banner h1 {
+                font-size: 22px;
+            }
+
+            .skills-table,
+            .skills-table tbody,
+            .skills-table tr,
+            .skills-table td {
+                display: block;
+                width: 100%;
+            }
+
+            .badge-row {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav.retro-nav ul {
+                justify-content: flex-start;
+            }
+        }
+
+        /* =====================================================
+           ACCESSIBILITY
+           ===================================================== */
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: #000080;
+            color: #ffffff;
+            padding: 6px 10px;
+            z-index: 10;
+        }
+
+        .skip-link:focus {
+            left: 10px;
+            top: 10px;
         }
     </style>
+
     <script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -917,271 +637,426 @@
 </head>
 
 <body>
-    <!-- FIXED OVERLAY NAVIGATION -->
-    <nav class="nav-bar-overlay">
-        <a href="#" class="nav-logo">IMAM ALI MUSTOFA</a>
-        <div class="nav-items">
-            <a href="#about">ABOUT</a>
-            <a href="#skills">SKILLS</a>
-            <a href="#experience">EXPERIENCE</a>
-            <a href="#projects">PROJECTS</a>
-            <a href="#opensource">OPEN SOURCE</a>
-        </div>
-    </nav>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- HERO BAND - FULL VIEWPORT PHOTOGRAPHY -->
-    <section class="hero-band" id="about">
-        <!-- Placeholder for full-bleed photography/video -->
-        <div class="hero-bg"></div>
-        <div class="hero-content">
-            <p class="micro-cap">SENIOR SOFTWARE ENGINEER</p>
-            <h1 class="display-xxl">IMAM ALI MUSTOFA</h1>
-            <p class="body-lg" style="max-width: 600px; color: var(--on-primary-mute); margin-bottom: var(--spacing-xxl);">
-                INDONESIA · REMOTE FRIENDLY<br />
-                SPECIALIZING IN LARAVEL & FULL-STACK DEVELOPMENT
-            </p>
-            <a href="#contact" class="button-ghost-on-dark">GET IN TOUCH</a>
+    <div class="page-wrap">
+        <div class="titlebar">
+            <span>imam-ali-mustofa-homepage.html — Netscape Navigator</span>
+            <span class="dots" aria-hidden="true"><span>_</span><span>□</span><span>X</span></span>
         </div>
-    </section>
 
-    <!-- SUMMARY SECTION -->
-    <section class="content-section" id="summary">
-        <div class="content-container">
-            <p class="body-lg">
-                Senior Software Engineer specializing in Laravel and full-stack web development. Experienced in building production systems including warehouse management, multi-role platforms, and scalable APIs. Strong focus on pragmatic architecture, performance, and shipping reliable software.
-            </p>
-        </div>
-    </section>
+        <div class="inner">
+            <!-- =====================================================
+                 HEADER
+                 ===================================================== -->
+            <header class="header-banner">
+                <div class="ascii-stars" aria-hidden="true">****************************************************</div>
+                <p class="welcome-line">~ WELCOME TO MY HOMEPAGE ~</p>
+                <h1>IMAM ALI MUSTOFA</h1>
+                <p class="job-title">SENIOR SOFTWARE ENGINEER</p>
+                <p class="status-indicator">
+                    <span class="dot blink">●</span> SYSTEM ONLINE &nbsp;|&nbsp;
+                    <span class="dot">●</span> WEBMASTER ACTIVE &nbsp;|&nbsp;
+                    <span class="dot">●</span> HTML HAND CODED
+                </p>
+                <div class="ascii-stars" aria-hidden="true">****************************************************</div>
+            </header>
 
-    <!-- SKILLS SECTION -->
-    <section class="content-section" id="skills">
-        <div class="content-container">
-            <h2 class="display-xl">SKILLS</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <div class="skill-title">BACKEND</div>
-                    <ul class="skill-list">
-                        <li>PHP 8.x</li>
-                        <li>Laravel 10–12</li>
-                        <li>REST API</li>
-                        <li>Auth, Queues, Events</li>
-                    </ul>
+            <div class="marquee-wrap" role="presentation" aria-hidden="true">
+                <span class="marquee-track">&lt;*&gt;--- ENTER THE WORLD OF CODE &amp; OPEN SOURCE ---&lt;*&gt;--- THANKS FOR VISITING MY LITTLE CORNER OF THE WEB ---&lt;*&gt;--- SIGN MY GUESTBOOK ---&lt;*&gt;</span>
+            </div>
+
+            <!-- =====================================================
+                 NAVIGATION
+                 ===================================================== -->
+            <nav class="retro-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#about">[ ABOUT ]</a></li>
+                    <li><a href="#skills">[ SKILLS ]</a></li>
+                    <li><a href="#experience">[ EXPERIENCE ]</a></li>
+                    <li><a href="#projects">[ PROJECTS ]</a></li>
+                    <li><a href="#opensource">[ OPEN SOURCE ]</a></li>
+                    <li><a href="#education">[ EDUCATION ]</a></li>
+                    <li><a href="#languages">[ LANGUAGES ]</a></li>
+                    <li><a href="#contact">[ CONTACT ]</a></li>
+                </ul>
+            </nav>
+
+            <main id="main-content">
+                <!-- =====================================================
+                     ABOUT
+                     ===================================================== -->
+                <section class="section" id="about">
+                    <div class="section-header">
+                        <h2>[ ABOUT ME ]</h2>
+                    </div>
+                    <div class="section-body">
+                        <p>
+                            Senior Software Engineer specializing in Laravel and full-stack web development.
+                            Experienced in building production systems including warehouse management,
+                            multi-role platforms, and scalable APIs. Strong focus on pragmatic architecture,
+                            performance, and shipping reliable software.
+                        </p>
+                        <p style="font-family: Arial, Helvetica, sans-serif; font-size: 13px;">
+                            LOCATION: INDONESIA &middot; REMOTE FRIENDLY<br />
+                            SPECIALTY: LARAVEL &amp; FULL-STACK DEVELOPMENT
+                        </p>
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     SKILLS
+                     ===================================================== -->
+                <section class="section" id="skills">
+                    <div class="section-header">
+                        <h2>[ TECHNICAL SKILLS ]</h2>
+                    </div>
+                    <div class="section-body">
+                        <table class="skills-table" role="presentation">
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="skill-box">
+                                            <div class="skill-box-title">BACKEND</div>
+                                            <ul>
+                                                <li>PHP 8.x</li>
+                                                <li>Laravel 10–12</li>
+                                                <li>REST API</li>
+                                                <li>Auth, Queues, Events</li>
+                                            </ul>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="skill-box">
+                                            <div class="skill-box-title">FRONTEND</div>
+                                            <ul>
+                                                <li>Inertia.js</li>
+                                                <li>React</li>
+                                                <li>TypeScript</li>
+                                                <li>Tailwind CSS</li>
+                                                <li>HTMX</li>
+                                            </ul>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="skill-box">
+                                            <div class="skill-box-title">DATABASE</div>
+                                            <ul>
+                                                <li>MySQL</li>
+                                                <li>MariaDB</li>
+                                                <li>SQLite</li>
+                                                <li>libSQL</li>
+                                                <li>Query Optimization</li>
+                                            </ul>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="skill-box">
+                                            <div class="skill-box-title">INFRASTRUCTURE</div>
+                                            <ul>
+                                                <li>Docker</li>
+                                                <li>NGINX</li>
+                                                <li>Caddy</li>
+                                                <li>Traefik</li>
+                                                <li>CI/CD</li>
+                                                <li>Linux</li>
+                                            </ul>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     EXPERIENCE
+                     ===================================================== -->
+                <section class="section" id="experience">
+                    <div class="section-header">
+                        <h2>[ EXPERIENCE ]</h2>
+                    </div>
+                    <div class="section-body">
+
+                        <div class="exp-item">
+                            <p class="exp-title">SENIOR SOFTWARE ENGINEER – FREELANCE / CONTRACT</p>
+                            <p class="exp-meta">2019 – PRESENT</p>
+                            <ul>
+                                <li>&gt; Designed and built Laravel-based production systems for real businesses</li>
+                                <li>&gt; Developed Warehouse Management Systems with multi-store and smart stock logic</li>
+                                <li>&gt; Implemented Inertia.js + React stacks following modern Laravel conventions</li>
+                                <li>&gt; Created modular plugin systems and internal developer tools</li>
+                                <li>&gt; Migrated and optimized server infrastructure and legacy codebases</li>
+                            </ul>
+                        </div>
+                        <div class="exp-sep" aria-hidden="true">====================================================</div>
+
+                        <div class="exp-item">
+                            <p class="exp-title">IT SUCCESS TEAM LEAD – POLITICAL CAMPAIGN</p>
+                            <p class="exp-meta">CENTRAL JAVA &middot; 2024</p>
+                            <ul>
+                                <li>&gt; Led internal IT systems for regional election campaign</li>
+                                <li>&gt; Handled data flow, reporting tools, and operational reliability</li>
+                            </ul>
+                        </div>
+                        <div class="exp-sep" aria-hidden="true">====================================================</div>
+
+                        <div class="exp-item">
+                            <p class="exp-title">SENIOR SOFTWARE ENGINEER – CV. KALIMOSODO AGRICULTURE</p>
+                            <p class="exp-meta">SEPTEMBER 2020 – PRESENT &middot; PATI, JAWA TENGAH, INDONESIA</p>
+                            <ul>
+                                <li>&gt; Leading software development initiatives for agricultural technology solutions</li>
+                                <li>&gt; Building scalable systems for farm management and supply chain optimization</li>
+                            </ul>
+                        </div>
+                        <div class="exp-sep" aria-hidden="true">====================================================</div>
+
+                        <div class="exp-item">
+                            <p class="exp-title">SENIOR SOFTWARE ENGINEER – PT. RAMADHAN CATUR LAYORDA</p>
+                            <p class="exp-meta">NOVEMBER 2021 – PRESENT &middot; TEGAL, CENTRAL JAVA</p>
+                            <ul>
+                                <li>&gt; Developing enterprise-level software solutions</li>
+                                <li>&gt; Architecting robust backend systems and APIs</li>
+                            </ul>
+                        </div>
+                        <div class="exp-sep" aria-hidden="true">====================================================</div>
+
+                        <div class="exp-item">
+                            <p class="exp-title">FULLSTACK WEB DEVELOPER – PT. HAYUNING INDO TECH</p>
+                            <p class="exp-meta">JUNE 2019 – APRIL 2021 &middot; MAGELANG</p>
+                            <ul>
+                                <li>&gt; Built full-stack web applications using modern PHP frameworks</li>
+                                <li>&gt; Developed responsive front-end interfaces and RESTful APIs</li>
+                            </ul>
+                        </div>
+                        <div class="exp-sep" aria-hidden="true">====================================================</div>
+
+                        <div class="exp-item">
+                            <p class="exp-title">FOUNDER – BETTA DEV INDONESIA</p>
+                            <p class="exp-meta">MAGELANG</p>
+                            <ul>
+                                <li>&gt; Founded tech community focused on developer growth and innovation</li>
+                                <li>&gt; "Smart itu sederhana, cukup keluar dari zona nyaman dan jangan pernah mengingat kita sudah belajar sampai mana, tapi kita sudah belajar apa?"</li>
+                            </ul>
+                        </div>
+                        <div class="exp-sep" aria-hidden="true">====================================================</div>
+
+                        <div class="exp-item">
+                            <p class="exp-title">MANAGER OF IT – QOVARCOIN</p>
+                            <p class="exp-meta">MAY 26, 2019 – NOVEMBER 26, 2019 &middot; MAGELANG</p>
+                            <ul>
+                                <li>&gt; Led IT operations for Qovar Ltd. UK representative office</li>
+                                <li>&gt; Developed Landing Page Qovar Coin</li>
+                                <li>&gt; Built Qovar Exchange platform</li>
+                                <li>&gt; Created Qovar Blockchain Explorer</li>
+                                <li>&gt; Developed Qovar Mobile App</li>
+                            </ul>
+                        </div>
+                        <div class="exp-sep" aria-hidden="true">====================================================</div>
+
+                        <div class="exp-item">
+                            <p class="exp-title">WEB APPLICATION DEVELOPER – ANTARAJA</p>
+                            <p class="exp-meta">JANUARY 28, 2019 – JUNE 30, 2019 &middot; YOGYAKARTA</p>
+                            <ul>
+                                <li>&gt; Developed web applications for logistics and delivery services</li>
+                                <li>&gt; Implemented tracking systems and customer-facing portals</li>
+                            </ul>
+                        </div>
+                        <div class="exp-sep" aria-hidden="true">====================================================</div>
+
+                        <div class="exp-item">
+                            <p class="exp-title">FULLSTACK PHP DEVELOPER – CAFE IMERS</p>
+                            <p class="exp-meta">OCTOBER 17, 2018 – JANUARY 17, 2019 &middot; SLEMAN</p>
+                            <ul>
+                                <li>&gt; Provided IT Consulting and Digital Marketing services</li>
+                                <li>&gt; Developed software and applications for hospitality industry</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     PROJECTS
+                     ===================================================== -->
+                <section class="section" id="projects">
+                    <div class="section-header">
+                        <h2>[ PROJECTS ]</h2>
+                    </div>
+                    <div class="section-body">
+                        <div class="project-entry">
+                            <span class="tag">[ PROJECT #01 ]</span>
+                            <strong>Warehouse Management System</strong><br />
+                            Laravel 12 / Inertia / React — multi-warehouse stock control
+                        </div>
+                        <div class="project-entry">
+                            <span class="tag">[ PROJECT #02 ]</span>
+                            <strong>Dynamic Laravel Plugin System</strong><br />
+                            Runtime enable/disable, provider auto-registration
+                        </div>
+                        <div class="project-entry">
+                            <span class="tag">[ PROJECT #03 ]</span>
+                            <strong>Infrastructure Migration</strong><br />
+                            NGINX to Caddy with simplified secure configuration
+                        </div>
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     OPEN SOURCE
+                     ===================================================== -->
+                <section class="section" id="opensource">
+                    <div class="section-header">
+                        <h2>[ OPEN SOURCE PROJECTS ]</h2>
+                    </div>
+                    <div class="section-body">
+                        <ul class="os-list">
+                            <li>
+                                <span class="plus">[+]</span>
+                                <a class="os-link" href="https://github.com/darkterminal/ffrs" target="_blank" rel="noopener">FFRS</a>
+                                <a class="visit-badge" href="https://github.com/darkterminal/ffrs" target="_blank" rel="noopener">VISIT PROJECT</a>
+                                <p class="os-desc">ffmpeg but with plain English</p>
+                            </li>
+                            <li>
+                                <span class="plus">[+]</span>
+                                <a class="os-link" href="https://github.com/darkterminal/escpos-printer-server" target="_blank" rel="noopener">ESCPOS-PRINTER-SERVER</a>
+                                <a class="visit-badge" href="https://github.com/darkterminal/escpos-printer-server" target="_blank" rel="noopener">VISIT PROJECT</a>
+                                <p class="os-desc">A simple and efficient ESC/POS printer server built with PHP</p>
+                            </li>
+                            <li>
+                                <span class="plus">[+]</span>
+                                <a class="os-link" href="https://github.com/darkterminal/mylibsqladmin" target="_blank" rel="noopener">MYLIBSQLADMIN</a>
+                                <a class="visit-badge" href="https://github.com/darkterminal/mylibsqladmin" target="_blank" rel="noopener">VISIT PROJECT</a>
+                                <span class="new-badge">NEW!</span>
+                                <p class="os-desc">MylibSQLAdmin - A Modern libSQL Database Management Platform</p>
+                            </li>
+                            <li>
+                                <span class="plus">[+]</span>
+                                <a class="os-link" href="https://github.com/darkterminal/whatsback-web" target="_blank" rel="noopener">WHATSBACK-WEB</a>
+                                <a class="visit-badge" href="https://github.com/darkterminal/whatsback-web" target="_blank" rel="noopener">VISIT PROJECT</a>
+                                <p class="os-desc">Host Your Own WhatsApp Provider - Free and Open Source</p>
+                            </li>
+                            <li>
+                                <span class="plus">[+]</span>
+                                <a class="os-link" href="https://github.com/tursodatabase/turso-driver-laravel" target="_blank" rel="noopener">TURSO-DRIVER-LARAVEL</a>
+                                <a class="visit-badge" href="https://github.com/tursodatabase/turso-driver-laravel" target="_blank" rel="noopener">VISIT PROJECT</a>
+                                <p class="os-desc">Turso Driver for Laravel with Native libSQL - Community SDK</p>
+                            </li>
+                            <li>
+                                <span class="plus">[+]</span>
+                                <a class="os-link" href="https://github.com/tursodatabase/turso-client-php" target="_blank" rel="noopener">TURSO-CLIENT-PHP</a>
+                                <a class="visit-badge" href="https://github.com/tursodatabase/turso-client-php" target="_blank" rel="noopener">VISIT PROJECT</a>
+                                <p class="os-desc">Turso + PHP - libSQL Extension for PHP (Community SDK)</p>
+                            </li>
+                            <li>
+                                <span class="plus">[+]</span>
+                                <a class="os-link" href="https://github.com/darkterminal/turso-http-laravel" target="_blank" rel="noopener">TURSO-HTTP-LARAVEL</a>
+                                <a class="visit-badge" href="https://github.com/darkterminal/turso-http-laravel" target="_blank" rel="noopener">VISIT PROJECT</a>
+                                <p class="os-desc">Turso/libSQL HTTP SDK for Laravel</p>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     EDUCATION
+                     ===================================================== -->
+                <section class="section" id="education">
+                    <div class="section-header">
+                        <h2>[ EDUCATION ]</h2>
+                    </div>
+                    <div class="section-body">
+                        <p>
+                            Self-directed engineering education through real-world projects, open-source work,
+                            and continuous experimentation.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     LANGUAGES
+                     ===================================================== -->
+                <section class="section" id="languages">
+                    <div class="section-header">
+                        <h2>[ LANGUAGES ]</h2>
+                    </div>
+                    <div class="section-body">
+                        <p>
+                            INDONESIAN (NATIVE), ENGLISH (PROFESSIONAL WORKING PROFICIENCY)
+                        </p>
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     CONTACT
+                     ===================================================== -->
+                <section class="section" id="contact">
+                    <div class="section-header">
+                        <h2>[ CONTACT / LINKS ]</h2>
+                    </div>
+                    <div class="section-body">
+                        <p>Feel free to drop by and say hello via any of the links below:</p>
+                        <ul>
+                            <li>GITHUB: <a href="https://github.com/darkterminal" target="_blank" rel="noopener">github.com/darkterminal</a></li>
+                            <li>X (TWITTER): <a href="https://x.com/panggilmeiam" target="_blank" rel="noopener">@panggilmeiam</a></li>
+                            <li>DEV.TO: <a href="https://dev.to/darkterminal" target="_blank" rel="noopener">dev.to/darkterminal</a></li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+
+            <!-- =====================================================
+                 FOOTER / WEBMASTER AREA
+                 ===================================================== -->
+            <footer class="webmaster-area">
+                <div class="divider-ascii" style="color:#808080;" aria-hidden="true">----------------------------------------------------</div>
+                <p>This page is proudly hand-coded.<br />HTML / CSS / JavaScript. No frameworks were harmed in the making of this site.</p>
+                <div class="under-construction">&#9888; PAGE ALWAYS UNDER CONSTRUCTION &#9888;</div>
+                <p>
+                    GITHUB: <a href="https://github.com/darkterminal" target="_blank" rel="noopener">GITHUB.COM/DARKTERMINAL</a> &middot;
+                    X: <a href="https://x.com/panggilmeiam" target="_blank" rel="noopener">@PANGGILMEIAM</a> &middot;
+                    DEV.TO: <a href="https://dev.to/darkterminal" target="_blank" rel="noopener">DEV.TO/DARKTERMINAL</a>
+                </p>
+                <div class="badge-row">
+                    <span class="best-viewed-badge">BEST VIEWED WITH<br />NETSCAPE NAVIGATOR</span>
+                    <span class="best-viewed-badge">BEST VIEWED WITH<br />INTERNET EXPLORER</span>
+                    <span class="best-viewed-badge">OPTIMIZED FOR<br />800 x 600</span>
                 </div>
-                <div class="skill-category">
-                    <div class="skill-title">FRONTEND</div>
-                    <ul class="skill-list">
-                        <li>Inertia.js</li>
-                        <li>React</li>
-                        <li>TypeScript</li>
-                        <li>Tailwind CSS</li>
-                        <li>HTMX</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <div class="skill-title">DATABASE</div>
-                    <ul class="skill-list">
-                        <li>MySQL</li>
-                        <li>MariaDB</li>
-                        <li>SQLite</li>
-                        <li>libSQL</li>
-                        <li>Query Optimization</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <div class="skill-title">INFRASTRUCTURE</div>
-                    <ul class="skill-list">
-                        <li>Docker</li>
-                        <li>NGINX</li>
-                        <li>Caddy</li>
-                        <li>Traefik</li>
-                        <li>CI/CD</li>
-                        <li>Linux</li>
-                    </ul>
-                </div>
-            </div>
+                <p>VISITOR COUNTER (decorative):</p>
+                <div class="visitor-counter" aria-label="Decorative visitor counter, not a real statistic">000001</div>
+                <div class="divider-ascii" style="color:#808080;" aria-hidden="true">----------------------------------------------------</div>
+            </footer>
         </div>
-    </section>
+    </div>
 
-    <!-- EXPERIENCE SECTION -->
-    <section class="content-section" id="experience">
-        <div class="content-container">
-            <h2 class="display-xl">EXPERIENCE</h2>
-            
-            <div class="experience-item">
-                <h3 class="experience-title">SENIOR SOFTWARE ENGINEER – FREELANCE / CONTRACT</h3>
-                <p class="experience-meta">2019 – PRESENT</p>
-                <ul class="experience-list">
-                    <li>Designed and built Laravel-based production systems for real businesses</li>
-                    <li>Developed Warehouse Management Systems with multi-store and smart stock logic</li>
-                    <li>Implemented Inertia.js + React stacks following modern Laravel conventions</li>
-                    <li>Created modular plugin systems and internal developer tools</li>
-                    <li>Migrated and optimized server infrastructure and legacy codebases</li>
-                </ul>
-            </div>
+    <script>
+        // Small decorative interaction: cycle the status indicator text,
+        // purely cosmetic, no application logic.
+        (function () {
+            var statusEl = document.querySelector('.status-indicator');
+            if (!statusEl) return;
 
-            <div class="experience-item">
-                <h3 class="experience-title">IT SUCCESS TEAM LEAD – POLITICAL CAMPAIGN</h3>
-                <p class="experience-meta">CENTRAL JAVA · 2024</p>
-                <ul class="experience-list">
-                    <li>Led internal IT systems for regional election campaign</li>
-                    <li>Handled data flow, reporting tools, and operational reliability</li>
-                </ul>
-            </div>
+            var messages = [
+                '● SYSTEM ONLINE &nbsp;|&nbsp; ● WEBMASTER ACTIVE &nbsp;|&nbsp; ● HTML HAND CODED',
+                '● GUESTBOOK OPEN &nbsp;|&nbsp; ● 56K MODEM READY &nbsp;|&nbsp; ● NO COOKIES USED'
+            ];
 
-            <div class="experience-item">
-                <h3 class="experience-title">SENIOR SOFTWARE ENGINEER – CV. KALIMOSODO AGRICULTURE</h3>
-                <p class="experience-meta">SEPTEMBER 2020 – PRESENT · PATI, JAWA TENGAH, INDONESIA</p>
-                <ul class="experience-list">
-                    <li>Leading software development initiatives for agricultural technology solutions</li>
-                    <li>Building scalable systems for farm management and supply chain optimization</li>
-                </ul>
-            </div>
+            var prefersReducedMotion = window.matchMedia &&
+                window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-            <div class="experience-item">
-                <h3 class="experience-title">SENIOR SOFTWARE ENGINEER – PT. RAMADHAN CATUR LAYORDA</h3>
-                <p class="experience-meta">NOVEMBER 2021 – PRESENT · TEGAL, CENTRAL JAVA</p>
-                <ul class="experience-list">
-                    <li>Developing enterprise-level software solutions</li>
-                    <li>Architecting robust backend systems and APIs</li>
-                </ul>
-            </div>
+            if (prefersReducedMotion) return;
 
-            <div class="experience-item">
-                <h3 class="experience-title">FULLSTACK WEB DEVELOPER – PT. HAYUNING INDO TECH</h3>
-                <p class="experience-meta">JUNE 2019 – APRIL 2021 · MAGELANG</p>
-                <ul class="experience-list">
-                    <li>Built full-stack web applications using modern PHP frameworks</li>
-                    <li>Developed responsive front-end interfaces and RESTful APIs</li>
-                </ul>
-            </div>
-
-            <div class="experience-item">
-                <h3 class="experience-title">FOUNDER – BETTA DEV INDONESIA</h3>
-                <p class="experience-meta">MAGELANG</p>
-                <ul class="experience-list">
-                    <li>Founded tech community focused on developer growth and innovation</li>
-                    <li>"Smart itu sederhana, cukup keluar dari zona nyaman dan jangan pernah mengingat kita sudah belajar sampai mana, tapi kita sudah belajar apa?"</li>
-                </ul>
-            </div>
-
-            <div class="experience-item">
-                <h3 class="experience-title">MANAGER OF IT – QOVARCOIN</h3>
-                <p class="experience-meta">MAY 26, 2019 – NOVEMBER 26, 2019 · MAGELANG</p>
-                <ul class="experience-list">
-                    <li>Led IT operations for Qovar Ltd. UK representative office</li>
-                    <li>Developed Landing Page Qovar Coin</li>
-                    <li>Built Qovar Exchange platform</li>
-                    <li>Created Qovar Blockchain Explorer</li>
-                    <li>Developed Qovar Mobile App</li>
-                </ul>
-            </div>
-
-            <div class="experience-item">
-                <h3 class="experience-title">WEB APPLICATION DEVELOPER – ANTARAJA</h3>
-                <p class="experience-meta">JANUARY 28, 2019 – JUNE 30, 2019 · YOGYAKARTA</p>
-                <ul class="experience-list">
-                    <li>Developed web applications for logistics and delivery services</li>
-                    <li>Implemented tracking systems and customer-facing portals</li>
-                </ul>
-            </div>
-
-            <div class="experience-item">
-                <h3 class="experience-title">FULLSTACK PHP DEVELOPER – CAFE IMERS</h3>
-                <p class="experience-meta">OCTOBER 17, 2018 – JANUARY 17, 2019 · SLEMAN</p>
-                <ul class="experience-list">
-                    <li>Provided IT Consulting and Digital Marketing services</li>
-                    <li>Developed software and applications for hospitality industry</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section class="content-section" id="projects">
-        <div class="content-container">
-            <h2 class="display-xl">PROJECTS</h2>
-            <ul class="projects-list">
-                <li>
-                    Warehouse Management System – Laravel 12, Inertia, React, multi-warehouse stock control
-                </li>
-                <li>
-                    Dynamic Laravel Plugin System – runtime enable/disable, provider auto-registration
-                </li>
-                <li>
-                    Infrastructure Migration – NGINX to Caddy with simplified secure configuration
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- OPEN SOURCE SECTION -->
-    <section class="content-section" id="opensource">
-        <div class="content-container">
-            <h2 class="display-xl">OPEN SOURCE PROJECTS</h2>
-            <ul class="opensource-list">
-                <li>
-                    <a href="https://github.com/darkterminal/ffrs" target="_blank" class="opensource-link">FFRS</a>
-                    <p class="opensource-desc">ffmpeg but with plain English</p>
-                </li>
-                <li>
-                    <a href="https://github.com/darkterminal/escpos-printer-server" target="_blank" class="opensource-link">ESCPOS-PRINTER-SERVER</a>
-                    <p class="opensource-desc">A simple and efficient ESC/POS printer server built with PHP</p>
-                </li>
-                <li>
-                    <a href="https://github.com/darkterminal/mylibsqladmin" target="_blank" class="opensource-link">MYLIBSQLADMIN</a>
-                    <p class="opensource-desc">MylibSQLAdmin - A Modern libSQL Database Management Platform</p>
-                </li>
-                <li>
-                    <a href="https://github.com/darkterminal/whatsback-web" target="_blank" class="opensource-link">WHATSBACK-WEB</a>
-                    <p class="opensource-desc">Host Your Own WhatsApp Provider - Free and Open Source</p>
-                </li>
-                <li>
-                    <a href="https://github.com/tursodatabase/turso-driver-laravel" target="_blank" class="opensource-link">TURSO-DRIVER-LARAVEL</a>
-                    <p class="opensource-desc">Turso Driver for Laravel with Native libSQL - Community SDK</p>
-                </li>
-                <li>
-                    <a href="https://github.com/tursodatabase/turso-client-php" target="_blank" class="opensource-link">TURSO-CLIENT-PHP</a>
-                    <p class="opensource-desc">Turso + PHP - libSQL Extension for PHP (Community SDK)</p>
-                </li>
-                <li>
-                    <a href="https://github.com/darkterminal/turso-http-laravel" target="_blank" class="opensource-link">TURSO-HTTP-LARAVEL</a>
-                    <p class="opensource-desc">Turso/libSQL HTTP SDK for Laravel</p>
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- EDUCATION SECTION -->
-    <section class="content-section" id="education">
-        <div class="content-container">
-            <h2 class="display-xl">EDUCATION</h2>
-            <p class="body-md">
-                Self-directed engineering education through real-world projects, open-source work, and continuous experimentation.
-            </p>
-        </div>
-    </section>
-
-    <!-- LANGUAGES SECTION -->
-    <section class="content-section" id="languages">
-        <div class="content-container">
-            <h2 class="display-xl">LANGUAGES</h2>
-            <p class="body-md">
-                INDONESIAN (NATIVE), ENGLISH (PROFESSIONAL WORKING PROFICIENCY)
-            </p>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="footer-dark" id="contact">
-        <div class="footer-content">
-            <p class="footer-text">
-                BUILT AS A MINIMAL ONLINE RESUME. NO FRAMEWORKS. NO DECORATION. JUST CONTENT.<br /><br />
-                GITHUB: <a href="https://github.com/darkterminal" target="_blank" class="link-on-dark">GITHUB.COM/DARKTERMINAL</a> · 
-                X: <a href="https://x.com/panggilmeiam" target="_blank" class="link-on-dark">@PANGGILMEIAM</a> · 
-                DEV.TO: <a href="https://dev.to/darkterminal" target="_blank" class="link-on-dark">DEV.TO/DARKTERMINAL</a>
-            </p>
-        </div>
-    </footer>
+            var i = 0;
+            setInterval(function () {
+                i = (i + 1) % messages.length;
+                statusEl.innerHTML = messages[i].replace(
+                    /●/g,
+                    '<span class="dot' + (i === 0 ? ' blink' : '') + '">●</span>'
+                );
+            }, 6000);
+        })();
+    </script>
 </body>
 
 </html>
