@@ -1,0 +1,77 @@
+- role: Senior Software Engineer
+  company: Freelance / Contract
+  period: "2019 – PRESENT"
+  location: Remote
+  highlights:
+    - Designed and built Laravel-based production systems for real businesses
+    - Developed Warehouse Management Systems with multi-store and smart stock logic
+    - Implemented Inertia.js + React stacks following modern Laravel conventions
+    - Created modular plugin systems and internal developer tools
+    - Migrated and optimized server infrastructure and legacy codebases
+
+- role: IT Success Team Lead
+  company: Political Campaign
+  period: "2024"
+  location: Central Java
+  highlights:
+    - Led internal IT systems for regional election campaign
+    - Handled data flow, reporting tools, and operational reliability
+
+- role: Senior Software Engineer
+  company: CV. Kalimosodo Agriculture
+  period: "SEPTEMBER 2020 – PRESENT"
+  location: Pati, Jawa Tengah, Indonesia
+  highlights:
+    - Leading software development initiatives for agricultural technology solutions
+    - Building scalable systems for farm management and supply chain optimization
+
+- role: Senior Software Engineer
+  company: PT. Ramadhan Catur Layorda
+  period: "NOVEMBER 2021 – PRESENT"
+  location: Tegal, Central Java
+  highlights:
+    - Developing enterprise-level software solutions
+    - Architecting robust backend systems and APIs
+
+- role: Fullstack Web Developer
+  company: PT. Hayuning Indo Tech
+  period: "JUNE 2019 – APRIL 2021"
+  location: Magelang
+  highlights:
+    - Built full-stack web applications using modern PHP frameworks
+    - Developed responsive front-end interfaces and RESTful APIs
+
+- role: Founder
+  company: Betta Dev Indonesia
+  period: ""
+  location: Magelang
+  highlights:
+    - Founded tech community focused on developer growth and innovation
+    - "\"Smart itu sederhana, cukup keluar dari zona nyaman dan jangan pernah mengingat kita sudah belajar sampai mana, tapi kita sudah belajar apa?\""
+
+- role: Manager of IT
+  company: Qovarcoin
+  period: "MAY 26, 2019 – NOVEMBER 26, 2019"
+  location: Magelang
+  highlights:
+    - Led IT operations for Qovar Ltd. UK representative office
+    - Developed Landing Page Qovar Coin
+    - Built Qovar Exchange platform
+    - Created Qovar Blockchain Explorer
+    - Developed Qovar Mobile App
+
+- role: Web Application Developer
+  company: Antaraja
+  period: "JANUARY 28, 2019 – JUNE 30, 2019"
+  location: Yogyakarta
+  highlights:
+    - Developed web applications for logistics and delivery services
+    - Implemented tracking systems and customer-facing portals
+
+- role: Fullstack PHP Developer
+  company: Cafe Imers
+  period: "OCTOBER 17, 2018 – JANUARY 17, 2019"
+  location: Sleman
+  highlights:
+    - Provided IT Consulting and Digital Marketing services
+    - Developed software and applications for hospitality industry

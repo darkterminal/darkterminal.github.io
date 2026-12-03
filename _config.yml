@@ -1,0 +1,28 @@
+title: Imam Ali Mustofa
+description: Software Freestyle Engineer — building open-source tools, backend systems, and developer experiences.
+url: "https://darkterminal.github.io"
+baseurl: ""
+author:
+  name: Imam Ali Mustofa
+  alias: darkterminal
+  role: Software Freestyle Engineer
+  location: Indonesia
+  bio: "I am a Software Freestyle Engineer and Slop Maintainer. I build pragmatic backend systems, open-source tools, and developer experiences that stay understandable."
+  avatar: "https://avatars.githubusercontent.com/u/32319439?v=4"
+  github: darkterminal
+  twitter: panggilmeiam
+  devto: darkterminal
+  email: ""
+  hireable: true
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .git
+  - .opencode
+collections: []
+plugins: []

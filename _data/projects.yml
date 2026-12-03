@@ -1,0 +1,119 @@
+- name: escpos-printer-server
+  display: ESC/POS Printer Server
+  description: "A simple and efficient ESC/POS printer server built with PHP. It exposes a server workflow for ESC/POS printing, making thermal printer integration easier to run and manage in backend environments."
+  url: https://github.com/darkterminal/escpos-printer-server
+  homepage: https://darkterminal.github.io/escpos-printer-server/
+  language: PHP
+  stars: 32
+  forks: 6
+  updated: "2026-12-02"
+  topics: [escpos-php, escpos-printer, printer-server, workerman]
+  activity: "Recent maintenance and updates on the printer server runtime and integration flow."
+
+- name: open-pos-printer-emulator
+  display: Open POS Printer Emulator
+  description: "A self-hosted ESC/POS printer emulator for local development and integration testing. It lets developers validate receipt-printing flows without physical printer hardware."
+  url: https://github.com/darkterminal/open-pos-printer-emulator
+  homepage: https://darkterminal.github.io/open-pos-printer-emulator/
+  language: TypeScript
+  stars: 4
+  forks: 1
+  updated: "2026-12-02"
+  topics: [escpos, emulator, developer-tools, testing]
+  activity: "Recently updated to support smoother local printer integration testing."
+
+- name: mylibsqladmin
+  display: MylibSQLAdmin
+  description: "A modern libSQL database management platform. MylibSQLAdmin focuses on making libSQL/SQLite-compatible database operations approachable through a self-hosted web interface."
+  url: https://github.com/darkterminal/mylibsqladmin
+  homepage: https://darkterminal.github.io/mylibsqladmin/
+  language: PHP
+  stars: 62
+  forks: 7
+  updated: "2026-11-27"
+  topics: [database, libsql, sqlite, self-hosted, webgui]
+  activity: "Flagship database tooling project with active platform and management workflow improvements."
+
+- name: turso-php-ecosystem
+  display: Turso PHP Ecosystem
+  description: "A curated ecosystem hub for Turso SDK usage in PHP. It documents and connects the moving parts around Turso/libSQL integrations across PHP frameworks and tooling."
+  url: https://github.com/darkterminal/turso-php-ecosystem
+  homepage: https://darkterminal.github.io/turso-php-ecosystem/
+  language: JavaScript
+  stars: 3
+  forks: 0
+  updated: "2026-11-26"
+  topics: [turso, php, laravel, sqlite, doctrine-orm]
+  activity: "Recent ecosystem documentation and integration map updates for PHP developers."
+
+- name: ffrs
+  display: ffrs
+  description: "A Rust CLI that translates plain English commands into ffmpeg commands. ffrs aims to make media conversion workflows more approachable without hiding the power of ffmpeg."
+  url: https://github.com/darkterminal/ffrs
+  homepage: https://crates.io/crates/ffrs
+  language: Rust
+  stars: 2
+  forks: 0
+  updated: "2026-11-26"
+  topics: [rust, cli, ffmpeg, media, utility]
+  activity: "Recent CLI iteration on natural-language to ffmpeg command workflows."
+
+- name: turso-platform-laravel
+  display: Turso Platform Laravel
+  description: "Laravel integration for the Turso Platform API PHP SDK. It brings Turso platform operations into Laravel applications with a familiar package integration path."
+  url: https://github.com/darkterminal/turso-platform-laravel
+  homepage: https://darkterminal.github.io/turso-platform-laravel/
+  language: PHP
+  stars: 0
+  forks: 0
+  updated: "2026-11-25"
+  topics: [laravel, turso, php, sdk]
+  activity: "Recent package work aligning Laravel integration with Turso Platform API capabilities."
+
+- name: turso-api-client-php
+  display: Turso API Client PHP
+  description: "A PHP client for the Turso Platform API. It provides a programmatic interface for managing Turso platform resources from PHP applications and tooling."
+  url: https://github.com/darkterminal/turso-api-client-php
+  homepage: https://darkterminal.github.io/turso-api-client-php/
+  language: PHP
+  stars: 6
+  forks: 0
+  updated: "2026-11-25"
+  topics: [php, turso, api-client, sdk]
+  activity: "Recent SDK updates for Turso platform resource management."
+
+- name: turso-client-http
+  display: Turso Client HTTP
+  description: "The PHP library for Turso over HTTP. It enables PHP applications to interact with Turso/libSQL through HTTP, making edge/database integration practical in common PHP stacks."
+  url: https://github.com/darkterminal/turso-client-http
+  homepage: https://darkterminal.github.io/turso-client-http/
+  language: PHP
+  stars: 49
+  forks: 4
+  updated: "2026-11-24"
+  topics: [php, turso, libsql, sqlite, http]
+  activity: "Core PHP HTTP client used across Turso/libSQL integration scenarios."
+
+- name: turso-php-installer
+  display: Turso PHP Installer
+  description: "An installer script for the Turso/libSQL extension for PHP. It simplifies environment setup so developers can get the native extension running with less friction."
+  url: https://github.com/darkterminal/turso-php-installer
+  homepage: https://darkterminal.github.io/turso-php-installer/
+  language: PHP
+  stars: 20
+  forks: 4
+  updated: "2026-11-11"
+  topics: [php, libsql, turso, installer, extension]
+  activity: "Installer maintenance for smoother PHP extension setup across environments."
+
+- name: og-image-rest-generator
+  display: OG Image REST Generator
+  description: "A free REST tool for generating Open Graph images for websites and applications. It turns OG image generation into a simple API-driven workflow."
+  url: https://github.com/darkterminal/og-image-rest-generator
+  homepage: https://og-image-rest-generator.fly.dev
+  language: JavaScript
+  stars: 19
+  forks: 1
+  updated: "2026-11-04"
+  topics: [opengraph, rest-api, seo, image-generation]
+  activity: "Utility project for automated social preview image generation."
