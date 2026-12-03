@@ -1,4 +1,24 @@
 :root {
+  --bg: #16161a;
+  --bg-soft: #1e1e24;
+  --surface: #1c1c22;
+  --ink: #f0ede8;
+  --ink-soft: #d2cec6;
+  --muted: #a09b93;
+  --faint: #7e796f;
+  --line: #2e2e36;
+  --line-strong: #f0ede8;
+  --accent: #ff4da6;
+  --accent-soft: rgba(255, 77, 166, 0.14);
+  --radius: 0px;
+  --shadow: 0 1px 0 rgba(0,0,0,0.2);
+  --container: 1240px;
+  --font-display: 'Archivo', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
   --bg: #f4f2ee;
   --bg-soft: #eceae5;
   --surface: #fbfaf8;
@@ -8,13 +28,10 @@
   --faint: #8a8882;
   --line: #d8d4cd;
   --line-strong: #171717;
-  --accent: #ef4a22;
-  --accent-soft: rgba(239, 74, 34, 0.1);
-  --radius: 0px;
+  --accent: #ff2d8a;
+  --accent-soft: rgba(255, 45, 138, 0.1);
   --shadow: 0 1px 0 rgba(23,23,23,0.04);
-  --container: 1240px;
-  --font-display: 'Archivo', system-ui, -apple-system, sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  color-scheme: light;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -35,7 +52,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
 
 .skip-link {
-  position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff;
+  position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--bg);
   padding: 0.75rem 1rem; z-index: 1000; font-family: var(--font-mono); font-size: 0.75rem;
 }
 .skip-link:focus { left: 1rem; top: 1rem; }
@@ -68,7 +85,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 /* HEADER */
 .site-header {
   position: sticky; top: 0; z-index: 100;
-  background: rgba(244, 242, 238, 0.92);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
@@ -98,6 +115,13 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   flex-direction: column; gap: 7px;
 }
 .nav-toggle span:not(.sr-only) { display: block; width: 20px; height: 1.5px; background: var(--ink); transition: transform .2s, opacity .2s; }
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border: 1px solid var(--line); color: var(--ink-soft);
+  background: transparent; transition: color .2s, border-color .2s, background .2s;
+  margin-left: 0.25rem;
+}
+.theme-toggle:hover, .theme-toggle:focus-visible { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
 
 /* BUTTONS */
 .btn {
@@ -137,7 +161,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   font-family: var(--font-mono); font-size: 0.67rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted);
 }
 .meta-chip i { color: var(--ink-soft); font-size: 0.7rem; }
-.meta-chip-open { color: var(--ink); border-color: rgba(239,74,34,0.3); background: var(--accent-soft); }
+.meta-chip-open { color: var(--ink); border-color: color-mix(in srgb, var(--accent) 35%, transparent); background: var(--accent-soft); }
 .meta-chip-open i { color: var(--accent); font-size: 0.45rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 .hero-stats {
@@ -193,7 +217,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--accent);
   transform: scaleX(0); transform-origin: left; transition: transform .3s ease; z-index: 2;
 }
-.project-card:hover { border-color: #bdb9b1; transform: translateY(-2px); }
+.project-card:hover { border-color: var(--muted); transform: translateY(-2px); }
 .project-card:hover::before { transform: scaleX(1); }
 .project-body { padding: 1.4rem; display: flex; flex-direction: column; flex: 1; }
 .project-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.85rem; }
@@ -302,6 +326,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   }
   .site-nav.open { display: flex; }
   .site-nav a { width: 100%; }
+  .site-nav .theme-toggle { width: 100%; justify-content: flex-start; padding: 0.65rem 0.9rem; margin-left: 0; height: auto; }
   .project-grid { grid-template-columns: 1fr; }
   .exp-item { grid-template-columns: 1fr; gap: 0.75rem; padding: 1.5rem; }
 }

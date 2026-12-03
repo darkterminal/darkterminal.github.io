@@ -1,4 +1,34 @@
 (() => {
+  const root = document.documentElement;
+  const themeToggle = document.querySelector('.theme-toggle');
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  const themeColors = { dark: '#16161a', light: '#f4f2ee' };
+
+  function applyTheme(theme, persist) {
+    const next = theme === 'light' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    if (themeMeta) themeMeta.setAttribute('content', themeColors[next]);
+    if (themeToggle) {
+      const isDark = next === 'dark';
+      themeToggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+      themeToggle.setAttribute('title', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+      themeToggle.innerHTML = isDark
+        ? '<i class="fa-solid fa-sun" aria-hidden="true"></i>'
+        : '<i class="fa-solid fa-moon" aria-hidden="true"></i>';
+    }
+    if (persist) {
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    }
+  }
+
+  applyTheme(root.getAttribute('data-theme') || 'dark', false);
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+      applyTheme(current === 'dark' ? 'light' : 'dark', true);
+    });
+  }
+
   const toggle = document.querySelector('.nav-toggle');
   const nav = document.getElementById('site-nav');
   if (toggle && nav) {
