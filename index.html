@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Imam Ali Mustofa — Software Freestyle Engineer"
-description: "Software Freestyle Engineer building open-source tools, backend systems, and developer experiences. Open for hire."
+title: "Imam Ali Mustofa — Software Freestyle Engineer / Slop Maintainer"
+description: "Software Freestyle Engineer / Slop Maintainer building open-source tools, backend systems, and developer experiences. Open for hire."
 ---
 
 <header class="site-header" id="top">
@@ -31,10 +31,10 @@ description: "Software Freestyle Engineer building open-source tools, backend sy
   <section class="hero section-border">
     <div class="container hero-grid">
       <div class="hero-copy">
-        <p class="hud-label"><span class="hud-index">00</span> / SOFTWARE FREESTYLE ENGINEER</p>
+        <p class="hud-label"><span class="hud-index">00</span> / SOFTWARE FREESTYLE ENGINEER / SLOP MAINTAINER</p>
         <h1 class="hero-title">
           <span class="line">Building open-source</span>
-          <span class="line">tools with <span class="accent">craft</span>.</span>
+          <span class="line">tools while <span class="accent">dancing</span>.</span>
         </h1>
         <p class="hero-lead">
           I'm {{ site.author.name }} — also known as <strong>{{ site.author.alias }}</strong>. I design and ship pragmatic backend systems, developer tools, and open-source software that stay understandable in production.
@@ -108,13 +108,6 @@ description: "Software Freestyle Engineer building open-source tools, backend sy
       <div class="project-grid">
         {% for project in site.data.projects limit:10 %}
         <article class="project-card">
-          <div class="project-media">
-            <img src="https://opengraph.githubassets.com/1/{{ site.author.github }}/{{ project.name }}" alt="Preview of {{ project.display }}" loading="lazy" width="1200" height="630">
-            <div class="project-media-overlay">
-              <span class="hud-label">{{ project.language | default: "OSS" }}</span>
-              <span class="hud-label">{{ project.updated }}</span>
-            </div>
-          </div>
           <div class="project-body">
             <div class="project-top">
               <p class="project-index">{{ forloop.index | prepend: '00' | slice: -2, 2 }}</p>
@@ -124,6 +117,10 @@ description: "Software Freestyle Engineer building open-source tools, backend sy
                 <a href="{{ project.homepage }}" target="_blank" rel="noopener" aria-label="Homepage for {{ project.display }}"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 {% endif %}
               </div>
+            </div>
+            <div class="project-meta">
+              <span class="hud-label">{{ project.language | default: "OSS" }}</span>
+              <span class="hud-label">{{ project.updated }}</span>
             </div>
             <h3 class="project-title">{{ project.display }}</h3>
             <p class="project-desc">{{ project.description }}</p>

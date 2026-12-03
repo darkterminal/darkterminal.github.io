@@ -8,3 +8,4 @@ vendor/
 Thumbs.db
 *.gem
 Gemfile.lock
+.playwright-mcp/
