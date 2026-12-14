@@ -6,13 +6,13 @@
   language: PHP
   stars: 33
   forks: 6
-  updated: '2026-11-26'
+  updated: '2026-12-14'
   topics:
   - escpos-php
   - escpos-printer
   - printer-server
   - workerman
-  activity: Last pushed on 2026-11-26. A simple and efficient ESC/POS printer server built with PHP
+  activity: Last pushed on 2026-12-14. A simple and efficient ESC/POS printer server built with PHP
 - name: open-pos-printer-emulator
   display: Open Pos Printer Emulator
   description: Self-hosted ESC/POS printer emulator for local development and integration testing. No physical printer required.
@@ -21,9 +21,9 @@
   language: TypeScript
   stars: 4
   forks: 1
-  updated: '2026-11-27'
+  updated: '2026-12-14'
   topics: []
-  activity: Last pushed on 2026-11-27. Self-hosted ESC/POS printer emulator for local development and integration testing. No physical printer required.
+  activity: Last pushed on 2026-12-14. Self-hosted ESC/POS printer emulator for local development and integration testing. No physical printer required.
 - name: mylibsqladmin
   display: Mylibsqladmin
   description: MylibSQLAdmin - A Modern libSQL Database Management Platform
@@ -66,7 +66,7 @@
   language: Rust
   stars: 2
   forks: 0
-  updated: '2026-12-02'
+  updated: '2026-12-09'
   topics:
   - cli
   - conversion
@@ -74,7 +74,7 @@
   - media
   - rust
   - utility
-  activity: Last pushed on 2026-12-02. A Rust CLI that translates plain English commands into ffmpeg commands
+  activity: Last pushed on 2026-12-09. A Rust CLI that translates plain English commands into ffmpeg commands
 - name: turso-platform-laravel
   display: Turso Platform Laravel
   description: Laravel integration for Turso Platform API PHP SDK
@@ -122,7 +122,7 @@
   language: PHP
   stars: 20
   forks: 4
-  updated: '2026-12-07'
+  updated: '2026-12-14'
   topics:
   - database
   - extension
@@ -130,7 +130,7 @@
   - libsql
   - php
   - php-extension
-  activity: Last pushed on 2026-12-07. Turso/libSQL Extension for PHP Installer Script
+  activity: Last pushed on 2026-12-14. Turso/libSQL Extension for PHP Installer Script
 - name: og-image-rest-generator
   display: Og Image Rest Generator
   description: OG:IMAGE REST Generator is a free and powerful tool that simplifies the process of generating Open Graph images for your website or application.
